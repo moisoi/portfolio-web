@@ -1,0 +1,7 @@
+# Cinematic experience list
+
+The four rows in “Where I’ve made things move” are a vanilla CSS/HTML adaptation inspired by [Cinematic List](https://21st.dev/@daiwiikharihar/components/cinematic-list). Its component source is account-gated; this is an independent implementation and does not add React, Next or Tailwind. Desktop hover and keyboard focus brighten each user-provided image and expand its row; on smaller screens images are always visible above the text. All experience details and the existing HerCycle link remain in the document and available without JavaScript. Images are decorative in this context, since the adjacent text conveys the experience. Keyboard users can focus each row to reveal its image, and the link remains separately operable.
+
+Images are the user's originals, copied in the requested order: `assets/experience/hercycle.png` (1), `mmcy.jpg` (2), `meteku.png` (3), and `bandira.png` (4). No image is presented as an invented screenshot. The experience wording is unchanged.
+
+Run `npm run serve` and inspect the list at desktop and mobile widths; hover, focus the rows and HerCycle link with the keyboard, and check the no-JavaScript view. To roll back this adaptation, remove the final CSS block headed “Cinematic experience list”, remove the `xp-image` and `xp-number` elements and article `tabindex` attributes in the timeline, and remove `assets/experience/` if not otherwise needed.

@@ -1,0 +1,9 @@
+# Technology ecosystem marquee
+
+The supplied example depends on React, `motion/react`, `cn`, Tailwind and a `FlowingLogos` helper whose code was not included. For this static site, `index.html` uses four CSS marquee lanes sourced from the existing `TECH` and `DECORATIVE_TECH` inventory. Existing local icons and every label are preserved; entries without a logo remain text. The lanes are decorative, duplicate their sequences for a continuous loop, and pause when off-screen or the page is hidden, independently of WebGL availability. The expandable, stationary 76-item list remains the keyboard/screen-reader-accessible representation. The existing no-JavaScript text fallback is retained. The wider ecosystem remains distinct from demonstrated expertise.
+
+Run `npm run serve`, navigate to Skills, inspect the moving rows and open “Explore the wider ecosystem”. Test desktop, touch, keyboard, hidden-tab and WebGL-failure behavior. The continuous marquee follows the previously approved capable-device motion policy; it does not separately honor `prefers-reduced-motion`.
+
+## Optional React/shadcn setup
+
+A React migration is not required for this implementation. `HERCYCLE_CARD_3D.md` documents how to set up a separate React + TypeScript Vite project, Tailwind, the `@/*` alias and shadcn CLI. In that project, use `src/components/ui` (or configure a different path consistently) because shadcn and the supplied imports rely on the chosen alias. The default application styles would normally be `src/index.css`. Install `motion` only if using `motion/react`, plus `tw-animate-css` if the proposed CSS imports it. The source of `@/components/ui/logo-cloud-marquee-utils/flowing-logos` must also be supplied before the original React component can run. Do not use the example's unrelated remote logos in this portfolio.

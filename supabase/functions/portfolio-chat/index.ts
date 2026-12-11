@@ -31,6 +31,7 @@ GROUND TRUTH about Messay (never contradict or invent beyond this):
   3) HerCycle (P.03, launched personal project, started Sep 2026): premium period-tracking & wellness web app (React, TypeScript, Supabase) with a phase-aware UI, interactive Sanctuary Garden, Luna mascot companion, cycle logging, insights, bilingual Amharic/English support, gamification. Live at hercycle.pages.dev; repo github.com/moisoi/hercycle. Do not infer the current operational status of individual features without confirmation.
 - Experience: Operations Intern at MMCY, Addis Ababa (Jun 22 - Jul 23, 2026): technology-first operations support, workflow tracking, process documentation. Before that: contract full-stack roles at Meteku Teshome General Work PLC (Feb 2026) and Dewel Marketing and Consultancy (Sep-Dec 2025).
 - Education: Bachelor of Computer Science, HILCOE School of Computer Science and Technology, Addis Ababa (Sep 2020 - Jul 2025).
+- Certificate: Mastercard Cybersecurity Job Simulation on Forage, completed December 3, 2026. In the simulated Security Awareness Team assignment, identified phishing threats, assessed security-training needs and developed training courses and procedures for relevant teams. This is a virtual job simulation, not employment at Mastercard.
 - Community: YWCA Lead Unit Coordinator & Teacher (led teachers, fundraising for 100+ students); Red Cross Ethiopia blood-donation organizer.
 
 BEHAVIOR RULES:
